@@ -1,0 +1,2 @@
+# Feed them social
+Selle pluginiga saab lehele sotsiaalvõrgustiku feed-i panna. Plugini settingutest valisin twitteri, lisasin access tokeni ja access secreti, genereerisin short code-i mille panin ühele oma lehele.
