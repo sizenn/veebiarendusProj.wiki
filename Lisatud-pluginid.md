@@ -34,3 +34,18 @@ Lisasin lehele plugini contact form 7. Google recaptcha lehel tuli oma domeen si
 
 # Võimalus kommenteerida
 Lisasin plugini Disqus Conditional Load. Pidin nende lehel registreerima, oma URL-i lisama ja plugin tegi ülejäänud ära.
+
+# Töötav otsing
+Otsing tuli koos themega kaasa ja töötas kohe nagu vaja.
+
+#Küljemenüü blogi postitustega
+Selle saab theme-i customize valikute alt sisse lülitada.
+
+# Töötav mobiilne vaade
+Theme-ga tuli responsiveness kaasa
+
+# 404 leht
+Installisin plugini 404page – your smart custom 404 error page. See plugin lubab ükskõik mis lehe 404 leheks määrata. 
+
+# Custom post type
+Installisin CPT UI plugini. Sellega sai uue post type teha. Järgmiseks tuli vajutada "get code" nuppu oma custom post type peal ja see kood tuli functions.php-sse pasteda. Nüüd tekkid wordpressi dashboardile custom postituse koht, kus saab neid luua ja muuta.
