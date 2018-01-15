@@ -31,3 +31,6 @@ Lisasin wordpressi plugini Photo Gallery by WD. Plugini all tegin uue galerii, k
 
 # Kontaktivorm koos reCAPTCHA-ga
 Lisasin lehele plugini contact form 7. Google recaptcha lehel tuli oma domeen sisestada ja sain site ja secret key-d. Need panin contact->integration-isse ja siis sain kontakti vormi luues lisada ka reCAPTCHA. Shortcode-i lisasin kontakti lehele.
+
+# Võimalus kommenteerida
+Lisasin plugini Disqus Conditional Load. Pidin nende lehel registreerima, oma URL-i lisama ja plugin tegi ülejäänud ära.
